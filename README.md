@@ -103,5 +103,5 @@ data/samples/       demo transcripts + expected outputs
 - Direct audio upload with speaker diarisation; Jira, Linear and Notion trackers; Slack reminders.
 
 ## 11. Team
-- **Vedant Made** — Architecture and Backend ([GitHub](https://github.com/vedantmade) · [LinkedIn](https://linkedin.com/in/vedant-made))
+- **Vedant Made** — Architecture and Backend ([GitHub](https://github.com/vedantmade) · [LinkedIn](https://linkedin.com/in/vedantmade))
 - **Siddhart Gupta** — UI and AI
